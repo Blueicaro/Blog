@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <Version Value="13"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="Battleship.lpr"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="20"/>
+        <IsVisibleTab Value="True"/>
+        <CursorPos X="12" Y="4"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/battleship.core.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="20"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="319"/>
+        <CursorPos X="29" Y="330"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="23">
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="9"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="11" Column="8"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="38" Column="33" TopLine="21"/>
+      </Position>
+      <Position>
+        <Filename Value="Battleship.lpr"/>
+        <Caret Line="10" Column="12"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="11" Column="12"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="59" TopLine="37"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="58" TopLine="42"/>
+      </Position>
+      <Position>
+        <Filename Value="Battleship.lpr"/>
+        <Caret Line="8" Column="12"/>
+      </Position>
+      <Position>
+        <Filename Value="Battleship.lpr"/>
+        <Caret Line="6" Column="3"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="38" Column="11" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="Battleship.lpr"/>
+        <Caret Line="6" Column="3"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="61" Column="21" TopLine="46"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="59" Column="35" TopLine="36"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="322" Column="3" TopLine="320"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="95" Column="5" TopLine="71"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="113" Column="44" TopLine="106"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="213" Column="31" TopLine="205"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="273" Column="18" TopLine="263"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="314" Column="27" TopLine="300"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="315" Column="17" TopLine="300"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="331" Column="27" TopLine="316"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="333" Column="20" TopLine="318"/>
+      </Position>
+      <Position>
+        <Filename Value="src/battleship.core.pas"/>
+        <Caret Line="326" Column="27" TopLine="315"/>
+      </Position>
+      <Position>
+        <Filename Value="Battleship.lpr"/>
+        <Caret Line="88" Column="89" TopLine="60"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
